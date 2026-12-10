@@ -64,7 +64,6 @@ S15: End.
 ## 🚀 Logic Flowchart
 
 ![Calendar Generator Flowchart](flowchart.png)
-Calendar_Generator.ipynb
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python 3

@@ -61,23 +61,7 @@ S13: Download the text file using Google Colab.
 S14: If the month is invalid, display an error message.
 
 S15: End.
-🚀 Logic Flowchart
 
-flowchart TD
-    A([Start]) --> B[Import calendar module]
-    B --> C[/Enter year and month/]
-    C --> D{Month between 1 and 12?}
-    D -- Yes --> E[Generate calendar]
-    E --> F[Display calendar]
-    F --> G[Open calendar.txt]
-    G --> H[Write calendar to file]
-    H --> I[Close file]
-    I --> J[Read saved file]
-    J --> K[Display saved calendar]
-    K --> L[Download text file]
-    L --> M([End])
-    D -- No --> N[Display invalid month message]
-    N --> M
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python 3
